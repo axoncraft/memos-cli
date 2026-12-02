@@ -11,7 +11,7 @@ param(
 $ErrorActionPreference = "Stop"
 $script:InstalledCommandPath = $null
 
-$DefaultPackageSpec = "git+https://github.com/a574676848/memos-cli.git"
+$DefaultPackageSpec = "git+https://github.com/axoncraft/memos-cli.git"
 if ([string]::IsNullOrWhiteSpace($PackageSpec)) { $PackageSpec = $DefaultPackageSpec }
 if ([string]::IsNullOrWhiteSpace($PackageName)) { $PackageName = "memos-cli" }
 if ([string]::IsNullOrWhiteSpace($CommandName)) { $CommandName = "memos" }

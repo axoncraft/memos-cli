@@ -18,8 +18,8 @@ from .errors import ArgumentError
 from .version import PACKAGE_NAME, get_current_version
 
 
-DEFAULT_PACKAGE_SPEC = "git+https://github.com/a574676848/memos-cli.git"
-DEFAULT_VERSION_URL = "https://raw.githubusercontent.com/a574676848/memos-cli/main/pyproject.toml"
+DEFAULT_PACKAGE_SPEC = "git+https://github.com/axoncraft/memos-cli.git"
+DEFAULT_VERSION_URL = "https://raw.githubusercontent.com/axoncraft/memos-cli/main/pyproject.toml"
 DEFAULT_TIMEOUT_SECONDS = 5
 VERSION_PATTERN = re.compile(r"\d+|[A-Za-z]+")
 

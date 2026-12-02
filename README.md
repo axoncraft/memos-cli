@@ -18,13 +18,13 @@
 Linux / macOS:
 
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/a574676848/memos-cli/main/scripts/install.sh)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/axoncraft/memos-cli/main/scripts/install.sh)"
 ```
 
 Windows PowerShell:
 
 ```powershell
-iwr https://raw.githubusercontent.com/a574676848/memos-cli/main/scripts/install.ps1 -UseB | iex
+iwr https://raw.githubusercontent.com/axoncraft/memos-cli/main/scripts/install.ps1 -UseB | iex
 ```
 
 源码安装:
@@ -113,13 +113,13 @@ memos upgrade --check
 脚本升级：
 
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/a574676848/memos-cli/main/scripts/upgrade.sh)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/axoncraft/memos-cli/main/scripts/upgrade.sh)"
 ```
 
 Windows:
 
 ```powershell
-iwr https://raw.githubusercontent.com/a574676848/memos-cli/main/scripts/upgrade.ps1 -UseB | iex
+iwr https://raw.githubusercontent.com/axoncraft/memos-cli/main/scripts/upgrade.ps1 -UseB | iex
 ```
 
 默认升级来源同样是本仓库 GitHub 源码；需要临时改用其他来源时，可显式指定：

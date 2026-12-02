@@ -11,7 +11,7 @@
 安装脚本默认从本仓库 GitHub 源码安装：
 
 ```text
-git+https://github.com/a574676848/memos-cli.git
+git+https://github.com/axoncraft/memos-cli.git
 ```
 
 这样可以确保 Linux、macOS 和 Windows 获得同一套源码产物，避免 Windows PowerShell 误装到 PyPI 上旧版同名包。
@@ -19,7 +19,7 @@ git+https://github.com/a574676848/memos-cli.git
 ## Linux / macOS
 
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/a574676848/memos-cli/main/scripts/install.sh)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/axoncraft/memos-cli/main/scripts/install.sh)"
 ```
 
 这个命令的工作方式是：`curl` 从 GitHub raw 地址下载 `scripts/install.sh`，`/bin/bash -c` 在本机执行脚本。脚本内部负责检测 `pipx`、Python、已有 `memos` 命令，并决定安装或升级。
@@ -34,7 +34,7 @@ MEMOS_CLI_PACKAGE_SPEC=. scripts/install.sh
 ## Windows PowerShell
 
 ```powershell
-iwr https://raw.githubusercontent.com/a574676848/memos-cli/main/scripts/install.ps1 -UseB | iex
+iwr https://raw.githubusercontent.com/axoncraft/memos-cli/main/scripts/install.ps1 -UseB | iex
 ```
 
 本地仓库安装：
@@ -58,7 +58,7 @@ $env:MEMOS_CLI_PACKAGE_SPEC="."
 
 | 变量 | 默认值 | 说明 |
 | --- | --- | --- |
-| `MEMOS_CLI_PACKAGE_SPEC` | `git+https://github.com/a574676848/memos-cli.git` | pip / pipx 可识别的包来源，可设为 PyPI 包名、Git URL 或本地路径 |
+| `MEMOS_CLI_PACKAGE_SPEC` | `git+https://github.com/axoncraft/memos-cli.git` | pip / pipx 可识别的包来源，可设为 PyPI 包名、Git URL 或本地路径 |
 | `MEMOS_CLI_PACKAGE_NAME` | `memos-cli` | pipx 升级时使用的包名 |
 | `MEMOS_CLI_COMMAND_NAME` | `memos` | CLI 命令名 |
 | `MEMOS_CLI_INSTALL_MANAGER` | `auto` | 可选 `auto`、`pipx`、`pip`、`venv` |
@@ -99,7 +99,7 @@ memos -j upgrade --dry-run
 脚本形式：
 
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/a574676848/memos-cli/main/scripts/upgrade.sh)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/axoncraft/memos-cli/main/scripts/upgrade.sh)"
 ```
 
 Windows:

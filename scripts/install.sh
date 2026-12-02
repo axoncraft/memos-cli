@@ -1,7 +1,7 @@
 #!/usr/bin/env sh
 set -eu
 
-PACKAGE_SPEC="${MEMOS_CLI_PACKAGE_SPEC:-git+https://github.com/a574676848/memos-cli.git}"
+PACKAGE_SPEC="${MEMOS_CLI_PACKAGE_SPEC:-git+https://github.com/axoncraft/memos-cli.git}"
 PACKAGE_NAME="${MEMOS_CLI_PACKAGE_NAME:-memos-cli}"
 COMMAND_NAME="${MEMOS_CLI_COMMAND_NAME:-memos}"
 INSTALL_MANAGER="${MEMOS_CLI_INSTALL_MANAGER:-auto}"
